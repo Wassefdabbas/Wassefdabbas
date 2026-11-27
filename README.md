@@ -1,8 +1,6 @@
 # 💫 About Me:
 🚀 AI Engineering student in Syria, building applied AI systems that go beyond notebooks — RAG pipelines, multi-agent systems, and quantized VLMs.
 <br/><br/>
-💡 Co-founder of Revica, an AI agency building web & AI products.
-<br/><br/>
 🏆 Two-time national finalist, Syria Collegiate Programming Contest (SCPC).
 <br/><br/>
 🛠️ Comfortable across the full stack (MERN) with growing depth in ML/AI — from training a GPT-style model from scratch to shipping deployed FastAPI + React ML apps.
